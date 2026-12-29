@@ -14,12 +14,16 @@ Italian.
 
 ## Download
 
-| Phone | File |
-|---|---|
-| Android | [**CashFlow.apk**](https://github.com/v0xl7/release-CashFlow/releases/latest/download/CashFlow.apk) |
-| iPhone | Coming later |
+| Phone | Version | File |
+|---|---|---|
+| Android | 1.0.0 | [**CashFlow.apk**](https://github.com/v0xl7/release-CashFlow/raw/main/android/CashFlow.apk) (32 MB) |
+| iPhone | | Coming later |
 
-All versions are on the [releases page](https://github.com/v0xl7/release-CashFlow/releases).
+The Android version was tested in an emulator, not yet on a physical phone. Save a backup,
+and check that you can restore it, before you rely on the app.
+
+SHA-256 of `CashFlow.apk` 1.0.0:
+`baebf42f6268a3f3cad2b0192978a415bd41a21b370e371b57476c92e9fbd8bd`
 
 ## Install on Android
 
